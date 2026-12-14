@@ -18,11 +18,11 @@
   </header>
   <main class="wrap legal">
 <h1>Privacy policy</h1>
-<p class="updated">Last updated: 01.11.2026</p>
+<p class="updated">Last updated: 14.12.2026</p>
 <p class="intro">This policy explains which personal data Atleo processes, for which purposes, on which legal basis, and what rights you have.</p>
 <aside class="summary">
 <h2>The key points</h2>
-<ul><li>We only use your profile, food and workout data to provide the app to you. We do not sell it and do not use it for advertising.</li><li>It is stored on your device and on servers in the EU.</li><li>Data from Apple Health and Health Connect never leaves your device.</li><li>Usage analytics only with your consent, crash reports can be turned off at any time.</li><li>Purchases of Atleo Plus are handled by Apple or Google. We never receive your payment details.</li><li>You can delete your account with all of its data in the app at any time.</li></ul>
+<ul><li>We only use your profile, food and workout data to provide the app to you. We do not sell it and do not use it for advertising.</li><li>It is stored on your device and on servers in the EU.</li><li>Data from Apple Health and Health Connect never leaves your device, and neither do progress photos, body measurements and water. Photos of meals and nutrition labels are analysed on your device.</li><li>Usage analytics only with your consent, crash reports can be turned off at any time.</li><li>Purchases of Atleo Plus are handled by Apple or Google. We never receive your payment details.</li><li>You can delete your account with all of its data in the app at any time.</li></ul>
 <p class="note">The summary gives you an overview. The following sections are binding.</p>
 </aside>
 <nav class="toc">
@@ -40,10 +40,11 @@
 <li><a href="#section-10">Contact by email</a></li>
 <li><a href="#section-11">Feedback in the app</a></li>
 <li><a href="#section-12">Purchases (Atleo Plus)</a></li>
-<li><a href="#section-13">Retention and deletion</a></li>
-<li><a href="#section-14">Disclosure of data</a></li>
-<li><a href="#section-15">Your rights</a></li>
-<li><a href="#section-16">Changes</a></li>
+<li><a href="#section-13">Photos, camera and data only on your device</a></li>
+<li><a href="#section-14">Retention and deletion</a></li>
+<li><a href="#section-15">Disclosure of data</a></li>
+<li><a href="#section-16">Your rights</a></li>
+<li><a href="#section-17">Changes</a></li>
 </ol>
 </nav>
 <section id="section-1">
@@ -69,7 +70,7 @@ Germany<br>
 <section id="section-3">
 <h2>3. Profile, food journal and workouts</h2>
 <p>To calculate your calorie and nutrient needs and to provide the core features of the app, we process:</p>
-<ul><li>Profile data: date of birth, gender, height, weight and weight history, goal weight, activity level, calorie and nutrient goals</li><li>Food journal: the food, amounts, meal and date of your entries, and foods you created yourself</li><li>Workouts: exercises, sets, repetitions, weights, duration</li></ul>
+<ul><li>Profile data: date of birth, gender, height, weight and weight history, goal weight, activity level, calorie and nutrient goals</li><li>Food journal: the food, amounts, meal and date of your entries, foods you created yourself and saved meals</li><li>Workouts: exercises, sets, repetitions, weights, duration and exercises you created yourself</li></ul>
 <p>This data may allow conclusions about your health and is then specially protected. We process it based on your explicit consent (Art. 9(2)(a) GDPR), which you give after signing in and before setting up your profile, and to perform the user agreement (Art. 6(1)(b) GDPR). As proof, we store in your account when you agreed to which version of the consent. You can withdraw your consent at any time by deleting your account.</p>
 <p>The data is first stored on your device and synchronized with our backend, so that it is backed up and available on several devices. The backend is operated by Supabase, Inc., 970 Toa Payoh North #07-04, Singapore 318992, as our processor (Art. 28 GDPR) on servers in the European Union. Access from outside the EU, e.g. for support purposes, is only permitted on the basis of the EU Standard Contractual Clauses.</p>
 </section>
@@ -129,22 +130,29 @@ Germany<br>
 <p>RevenueCat does not receive health data or the content of your journal. The legal basis is the performance of the user agreement or of the agreement about Atleo Plus (Art. 6(1)(b) GDPR). RevenueCat stores the data at Amazon Web Services in the USA; the transfer is based on the EU Standard Contractual Clauses (Art. 46(2)(c) GDPR).</p>
 </section>
 <section id="section-13">
-<h2>13. Retention and deletion</h2>
-<p>We store your account, profile, journal and workout data for as long as your account exists. If you delete single entries, workouts or templates, we first mark them as deleted on our servers, so the deletion reaches your other devices too, and remove them for good after 14 days. You can delete your account at any time in the app under Settings → Profile → Delete account or request the deletion by email (see atleo.de/en/delete-account). This deletes all your data on our servers, at RevenueCat and on the device, unless statutory retention obligations apply; data at Apple or Google is not affected. Guest accounts that haven't been used for 90 days are deleted automatically with all their data, since they can't be accessed anymore after signing out or deleting the app anyway. Analytics data and crash reports are deleted after the periods stated in sections 6 and 7, feedback as stated in section 11.</p>
+<h2>13. Photos, camera and data only on your device</h2>
+<p>Some features process data only on your device. This data is not transferred to our servers or to third parties:</p>
+<ul><li>Progress photos and body measurements: photos you take with the camera or pick from your photo library are stored in the app's own storage on your device, together with the date and weight. They may be part of your device backup (e.g. iCloud or Google backup), which you manage yourself.</li><li>Water: the amount you drank is stored on your device only.</li><li>Meal photo: the photo of your meal is analysed by a language model from Apple that runs on your device (Apple Intelligence). The photo never leaves your device and is not stored. If you add recognized foods, they are stored like other entries in your food journal (section 3).</li><li>Nutrition label scan: the text recognition runs on your device (Apple Vision on iPhone, Google ML Kit on Android). The photo is neither stored nor transferred.</li><li>Sharing: images to share (e.g. for stories) are created on your device. They are only transferred when you pass them to another app yourself through your device's share menu.</li><li>Widgets and Live Activities: the app only passes the values shown to your device's operating system.</li></ul>
+<p>Google ML Kit is part of the app. It may send technical information about the use and performance of the text recognition (e.g. device model, app version, duration of the recognition) to Google Ireland Limited (provider and data transfer as in section 6), but no photos or recognized texts. The legal basis is our legitimate interest in a working text recognition (Art. 6(1)(f) GDPR).</p>
+<p>The app only accesses the camera and the photo library when you use one of these features and allow the access in the permission dialog of the operating system. You can revoke it at any time in the system settings. Since this data never leaves your device, we don't receive it and can neither see nor restore it. The legal basis is the performance of the user agreement (Art. 6(1)(b) GDPR). You delete this data by removing it in the app, deleting your account or uninstalling the app.</p>
 </section>
 <section id="section-14">
-<h2>14. Disclosure of data</h2>
-<p>We only share your data with the service providers named in this policy, as far as necessary for the respective purposes, or if we are legally obliged to. We do not sell data and do not use it for advertising. There is no automated decision-making, including profiling (Art. 22 GDPR).</p>
+<h2>14. Retention and deletion</h2>
+<p>We store your account, profile, journal and workout data for as long as your account exists. If you delete single entries, workouts, templates, saved meals or your own exercises, we first mark them as deleted on our servers, so the deletion reaches your other devices too, and remove them for good after 14 days. You can delete your account at any time in the app under Settings → Profile → Delete account or request the deletion by email (see atleo.de/en/delete-account). This deletes all your data on our servers, at RevenueCat and on the device, unless statutory retention obligations apply; data at Apple or Google is not affected. Guest accounts that haven't been used for 90 days are deleted automatically with all their data, since they can't be accessed anymore after signing out or deleting the app anyway. Analytics data and crash reports are deleted after the periods stated in sections 6 and 7, feedback as stated in section 11.</p>
 </section>
 <section id="section-15">
-<h2>15. Your rights</h2>
+<h2>15. Disclosure of data</h2>
+<p>We only share your data with the service providers named in this policy, as far as necessary for the respective purposes, or if we are legally obliged to. We do not sell data and do not use it for advertising. There is no automated decision-making, including profiling (Art. 22 GDPR).</p>
+</section>
+<section id="section-16">
+<h2>16. Your rights</h2>
 <p>You have the right to:</p>
 <ul><li>access your data (Art. 15 GDPR)</li><li>rectification of incorrect data (Art. 16 GDPR)</li><li>erasure (Art. 17 GDPR)</li><li>restriction of processing (Art. 18 GDPR)</li><li>data portability (Art. 20 GDPR)</li><li>withdraw any consent with effect for the future (Art. 7(3) GDPR)</li><li>lodge a complaint with a data protection supervisory authority (Art. 77 GDPR)</li></ul>
 <div class="notice"><h3>Right to object (Art. 21 GDPR)</h3><p>Where we process data based on legitimate interests (Art. 6(1)(f) GDPR), you can object at any time on grounds relating to your particular situation. You can also turn off crash reports directly in the settings.</p></div>
 <p>To exercise your rights, contact us at the email address in section 1.</p>
 </section>
-<section id="section-16">
-<h2>16. Changes</h2>
+<section id="section-17">
+<h2>17. Changes</h2>
 <p>We update this privacy policy when the app or the law changes. The version shown in the app applies.</p>
 </section>
   </main>
