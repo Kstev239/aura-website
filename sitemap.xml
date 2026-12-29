@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://atleo.de/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://atleo.de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atleo.de/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://atleo.de/"/>
+  </url>
+  <url>
+    <loc>https://atleo.de/en/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://atleo.de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atleo.de/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://atleo.de/"/>
+  </url>
+  <url>
+    <loc>https://atleo.de/datenschutz/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://atleo.de/datenschutz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atleo.de/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://atleo.de/datenschutz/"/>
+  </url>
+  <url>
+    <loc>https://atleo.de/en/privacy/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://atleo.de/datenschutz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atleo.de/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://atleo.de/datenschutz/"/>
+  </url>
+  <url>
+    <loc>https://atleo.de/nutzungsbedingungen/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://atleo.de/nutzungsbedingungen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atleo.de/en/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://atleo.de/nutzungsbedingungen/"/>
+  </url>
+  <url>
+    <loc>https://atleo.de/en/terms/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://atleo.de/nutzungsbedingungen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atleo.de/en/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://atleo.de/nutzungsbedingungen/"/>
+  </url>
+  <url>
+    <loc>https://atleo.de/impressum/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://atleo.de/impressum/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atleo.de/en/imprint/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://atleo.de/impressum/"/>
+  </url>
+  <url>
+    <loc>https://atleo.de/en/imprint/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.2</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://atleo.de/impressum/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atleo.de/en/imprint/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://atleo.de/impressum/"/>
+  </url>
+  <url>
+    <loc>https://atleo.de/konto-loeschen/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://atleo.de/konto-loeschen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atleo.de/en/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://atleo.de/konto-loeschen/"/>
+  </url>
+  <url>
+    <loc>https://atleo.de/en/delete-account/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://atleo.de/konto-loeschen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atleo.de/en/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://atleo.de/konto-loeschen/"/>
+  </url>
+</urlset>

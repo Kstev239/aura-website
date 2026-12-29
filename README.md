@@ -16,6 +16,8 @@ Plain HTML and CSS, no build step. German pages at the root, English pages under
   ```
 
   and commit the changed pages here.
+- `sitemap.xml` and `robots.txt`: for search engines. After changing a page, update its `lastmod`
+  in the sitemap; add new pages there with their language counterpart.
 - `CNAME`: the custom domain for GitHub Pages. `.nojekyll`: serves the files as they are (also
   `.well-known/` for app links later).
 
