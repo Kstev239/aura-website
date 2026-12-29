@@ -28,3 +28,7 @@ Plain HTML and CSS, no build step. German pages at the root, English pages under
 - `site.js`: optional enhancements of the landing pages (reveal on scroll), the pages work without it.
 
 No cookies, no tracking, no external resources (the font is served from this site), see the privacy policy.
+
+## App Store links
+
+The App Store links carry campaign parameters (`pt=127356437`, `ct=web-<lang>-<page>`, e.g. `web-de-home`, `web-de-rechner`, `web-en-home`, `web-en-calculator`). App Store Connect → Analytics → Acquisition → Campaigns shows the views and downloads per campaign. Use the same pattern for new pages; the JSON-LD `installUrl`/`downloadUrl` stay without parameters.
