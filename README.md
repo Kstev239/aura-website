@@ -19,4 +19,8 @@ Plain HTML and CSS, no build step. German pages at the root, English pages under
 - `CNAME`: the custom domain for GitHub Pages. `.nojekyll`: serves the files as they are (also
   `.well-known/` for app links later).
 
-No cookies, no tracking, no external resources (system fonts only), see the privacy policy.
+- `img/screens/de|en/`: app screenshots for the landing pages (JPEG, 598 px wide, from the store
+  screenshots). `fonts/`: Plus Jakarta Sans, the font of the app (OFL), served from this site.
+- `site.js`: optional enhancements of the landing pages (reveal on scroll), the pages work without it.
+
+No cookies, no tracking, no external resources (the font is served from this site), see the privacy policy.

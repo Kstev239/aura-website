@@ -3,63 +3,283 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Atleo – Ernährungstagebuch und Training</title>
-  <meta name="description" content="Atleo ist dein Ernährungstagebuch: Mahlzeiten per Barcode erfassen, Kalorien und Makros im Blick behalten und Trainings protokollieren.">
+  <title>Atleo – Kalorienzähler und Trainingstagebuch ohne Werbung</title>
+  <meta name="description" content="Atleo ist Kalorienzähler und Trainingstagebuch in einer App: Essen fotografieren oder scannen, Kalorien und Makros im Blick, jedes Training protokolliert und ein Coach, der mitdenkt. Ohne Werbung.">
   <meta name="apple-itunes-app" content="app-id=6819698083">
+  <meta name="theme-color" content="#f6f6f4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d0f12" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="Atleo – Kalorienzähler und Trainingstagebuch">
+  <meta property="og:description" content="Essen fotografieren, Makros im Blick, jedes Training protokolliert. Ohne Werbung.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://atleo.de/">
   <link rel="stylesheet" href="/style.css">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="alternate" hreflang="en" href="/en/">
+  <link rel="preload" href="/fonts/PlusJakartaSans-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="alternate" hreflang="de" href="https://atleo.de/">
+  <link rel="alternate" hreflang="en" href="https://atleo.de/en/">
+  <script src="/site.js" defer></script>
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="rings" viewBox="0 0 1024 1024">
+      <g fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round">
+        <circle cx="512" cy="512" r="480" stroke-opacity="0.35"/>
+        <path d="M512 112A400 400 0 1 1 131.6 388.4"/>
+        <path d="M512 192A320 320 0 1 1 263.2 713.2" stroke-opacity="0.75"/>
+        <path d="M512 272A240 240 0 0 1 542 750" stroke-opacity="0.55"/>
+      </g>
+    </symbol>
+  </svg>
+
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="/">Atleo</a>
-      <a class="lang" href="/en/" lang="en">English</a>
+      <nav class="nav" aria-label="Seitenbereiche">
+        <a href="#funktionen">Funktionen</a>
+        <a href="#training">Training</a>
+        <a href="#plus">Kostenlos &amp; Plus</a>
+      </nav>
+      <a class="lang" href="/en/" lang="en" hreflang="en">English</a>
+      <a class="header-cta" href="https://apps.apple.com/de/app/id6819698083">Laden</a>
     </div>
   </header>
 
-  <main class="wrap">
+  <main>
     <section class="hero">
-      <h1>Dein Ernährungstagebuch, einfach und schnell</h1>
-      <p>Erfasse Mahlzeiten per Barcode-Scan oder Suche, behalte Kalorien und Makros im Blick und protokolliere deine Trainings – auch offline.</p>
-      <a class="store-badge" href="https://apps.apple.com/de/app/id6819698083"><img src="/img/app-store-de.svg" alt="Laden im App Store" width="150" height="50"></a>
-      <p class="store-note">Für Android bald bei Google Play</p>
+      <div class="wrap">
+        <div class="hero-text">
+          <p class="eyebrow"><span class="tag">NEU</span> Atleo 2.0 mit KI-Scan</p>
+          <h1>Kalorien zählen und trainieren. <em>In einer App.</em></h1>
+          <p class="lead">Essen fotografieren oder scannen, Kalorien und Makros im Blick, jedes Training protokolliert – und ein Coach, der dir ehrlich sagt, wo du stehst.</p>
+          <div class="hero-actions">
+            <a class="store-badge" href="https://apps.apple.com/de/app/id6819698083"><img src="/img/app-store-de.svg" alt="Laden im App Store" width="160" height="53"></a>
+            <p class="store-note">Kostenlos fürs iPhone.<br>Android bald bei Google Play.</p>
+          </div>
+          <ul class="trust">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Keine Werbung, auch gratis</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Funktioniert offline</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Auch ohne Konto als Gast</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <svg class="rings"><use href="#rings"/></svg>
+          <figure class="phone back"><img src="/img/screens/de/ki-scan.jpg" alt="" width="598" height="1300"></figure>
+          <figure class="phone front"><img src="/img/screens/de/uebersicht.jpg" alt="" width="598" height="1300" fetchpriority="high"></figure>
+          <div class="float-card two">
+            <span class="dot"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l1.9 5.6L19.5 9.5l-5.6 1.9L12 17l-1.9-5.6L4.5 9.5l5.6-1.9zM19 15l.9 2.1 2.1.9-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg></span>
+            <div><strong>Lachs Poké Bowl</strong><span>per Foto erkannt · 520 kcal</span></div>
+          </div>
+          <div class="float-card one">
+            <span class="dot"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 1.5s1 3.2-1.6 6.1C9.6 10.2 7 12 7 15.5a5 5 0 0 0 10 0c0-1.7-.7-3.1-1.4-4 .1 1.6-.6 2.8-1.6 3.2.5-3.6-.4-8.7-.5-13.2z"/></svg></span>
+            <div><strong>22 Wochen in Folge</strong><span>trainiert, wie geplant</span></div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <ul class="features">
-      <li class="feature">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2M7 8v8M10 8v8M13 8v8M17 8v8"/></svg></div>
-        <h2>Barcode-Scanner</h2>
-        <p>Scanne den Barcode und Atleo findet das Produkt mit seinen Nährwerten in Open Food Facts.</p>
-      </li>
-      <li class="feature">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 9 9h-9z"/></svg></div>
-        <h2>Kalorien und Makros</h2>
-        <p>Persönliche Tagesziele für Kalorien, Kohlenhydrate, Eiweiß und Fett, berechnet aus deinen Angaben.</p>
-      </li>
-      <li class="feature">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6.5 6.5v11M17.5 6.5v11M3 9.5v5M21 9.5v5M6.5 12h11"/></svg></div>
-        <h2>Trainings</h2>
-        <p>Protokolliere deine Workouts und Übungen und sieh deine Fortschritte.</p>
-      </li>
-      <li class="feature">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 6.6a5 5 0 0 0-8.8-2.9 5 5 0 0 0-8.8 2.9c0 5.4 8.8 11.4 8.8 11.4s8.8-6 8.8-11.4z"/><path d="M3.5 11h4l2-3 3 6 2-3h6"/></svg></div>
-        <h2>Apple Health und Health Connect</h2>
-        <p>Schritte, verbrannte Kalorien, Puls und Schlaf deiner Smartwatch auf einen Blick. Die Daten verlassen dein Gerät nicht.</p>
-      </li>
-      <li class="feature">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 2l20 20M8.5 16.5a5 5 0 0 1 7 0M5 13a10 10 0 0 1 5.2-2.8M19 13a10 10 0 0 0-2.3-1.6M2 8.8a15 15 0 0 1 4.2-2.7M22 8.8A15 15 0 0 0 10.7 5M12 20h.01"/></svg></div>
-        <h2>Funktioniert offline</h2>
-        <p>Einträge werden zuerst auf deinem Gerät gespeichert und automatisch synchronisiert, sobald du wieder online bist.</p>
-      </li>
-      <li class="feature">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
-        <h2>Deine Daten bleiben deine</h2>
-        <p>Keine Werbung, kein Verkauf deiner Daten. Auf Wunsch nutzt du Atleo als Gast, ganz ohne Kontaktdaten.</p>
-      </li>
-    </ul>
+    <section class="section" id="funktionen">
+      <div class="wrap stories">
+        <article class="story reveal">
+          <div class="story-text">
+            <p class="kicker">KI-Scan</p>
+            <h2>Foto machen, fertig.</h2>
+            <p>Fotografiere deine Mahlzeit oder beschreibe sie in einem Satz. Atleo erkennt die Lebensmittel, schätzt die Mengen und nimmt die Nährwerte aus der Lebensmitteldatenbank.</p>
+            <ul class="checks">
+              <li>Du prüfst das Ergebnis und trägst es mit einem Tipp ein</li>
+              <li>Nährwerttabelle abfotografieren, erkannt direkt auf deinem iPhone</li>
+              <li>Schnell-Kalorien, wenn du nur ungefähr weißt, was du gegessen hast</li>
+            </ul>
+            <span class="chip">3 Scans gratis, mit Atleo Plus jeden Tag</span>
+          </div>
+          <div class="story-visual">
+            <figure class="phone"><img src="/img/screens/de/ki-scan.jpg" alt="Der KI-Scan erkennt eine Lachs Poké Bowl mit 520 kcal" width="598" height="1300" loading="lazy"></figure>
+          </div>
+        </article>
 
-    <p class="note">Atleo ersetzt keine ärztliche oder ernährungswissenschaftliche Beratung.</p>
+        <article class="story flip reveal">
+          <div class="story-text">
+            <p class="kicker">Tagebuch</p>
+            <h2>In Sekunden eingetragen.</h2>
+            <p>Barcode scannen oder lostippen: Atleo findet Produkte mit ihren Nährwerten schon beim Tippen, auch Marke und Produkt zusammen, etwa „Arla Skyr“.</p>
+            <ul class="checks">
+              <li>Barcode-Scanner kostenlos, ohne Werbung</li>
+              <li>Was du oft isst und deine Favoriten stehen ganz oben</li>
+              <li>Eigene Mahlzeiten aus mehreren Zutaten, mit einem Tipp eingetragen</li>
+            </ul>
+          </div>
+          <div class="story-visual">
+            <figure class="phone"><img src="/img/screens/de/suche.jpg" alt="Die Produktsuche mit den zuletzt gegessenen Lebensmitteln" width="598" height="1300" loading="lazy"></figure>
+          </div>
+        </article>
+
+        <article class="story reveal">
+          <div class="story-text">
+            <p class="kicker">Ziel-Coach</p>
+            <h2>Ein Coach, der mitdenkt.</h2>
+            <p>Passen Kalorien, Protein, Gewicht und Training zu deinem Ziel? Der Coach schaut auf deine echten Daten, gibt dir jede Woche einen Fokus und zeigt, wie die letzte gelaufen ist.</p>
+            <ul class="checks">
+              <li>7-Tage-Check für Kalorien, Protein, Gewicht und Training</li>
+              <li>Passt ein Tipp nicht zu dir, blendest du ihn aus</li>
+              <li>Das adaptive Kalorienziel lernt aus Gewicht und Essen, was du wirklich verbrauchst</li>
+            </ul>
+          </div>
+          <div class="story-visual">
+            <figure class="phone"><img src="/img/screens/de/coach.jpg" alt="Der Ziel-Coach: auf Kurs beim Abnehmen und Definieren" width="598" height="1300" loading="lazy"></figure>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section band" id="training">
+      <div class="wrap">
+        <article class="story flip reveal">
+          <div class="story-text">
+            <p class="kicker">Training</p>
+            <h2>Jedes Training im Griff.</h2>
+            <p>Vorlagen, Starter-Pläne und Ziel-Wiederholungen: Atleo merkt sich, was du letztes Mal geschafft hast, und schlägt mehr Gewicht vor, sobald es drin ist.</p>
+            <ul class="checks">
+              <li>Sätze auf dem Sperrbildschirm und in der Dynamic Island abhaken</li>
+              <li>Starter-Pläne von Ganzkörper bis Push/Pull/Beine oder zu Hause ohne Geräte</li>
+              <li>Aufwärm-, Drop- und Supersätze, Scheibenrechner und Pausentimer</li>
+              <li>Fertige Trainings landen auf Wunsch in Apple Health</li>
+            </ul>
+          </div>
+          <div class="story-visual">
+            <figure class="phone"><img src="/img/screens/de/training.jpg" alt="Der Trainings-Tab mit Wochenziel, Serie und Vorlagen" width="598" height="1300" loading="lazy"></figure>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap stories">
+        <article class="story reveal">
+          <div class="story-text">
+            <p class="kicker">Fortschritt</p>
+            <h2>Sieh, wie du dich veränderst.</h2>
+            <p>Gewicht, Kalorien und Protein als Trend statt Tageslaune. Mit „Fett oder Muskeln?“ schätzt Atleo aus Gewicht und Körpermaßen, ob du Fett verlierst oder Muskeln aufbaust – mit ehrlicher Spanne statt Scheingenauigkeit.</p>
+            <ul class="checks">
+              <li>Wochentrend statt Schwankungen von Tag zu Tag</li>
+              <li>Verläufe über 30, 90 und 365 Tage mit Prognose</li>
+              <li>Körpermaße und private Fortschrittsfotos, die auf deinem Gerät bleiben</li>
+            </ul>
+          </div>
+          <div class="story-visual">
+            <figure class="phone"><img src="/img/screens/de/verlauf.jpg" alt="Der Verlauf mit Gewichtstrend, Kalorien, Protein und geschätztem Verbrauch" width="598" height="1300" loading="lazy"></figure>
+          </div>
+        </article>
+
+        <article class="story flip reveal">
+          <div class="story-text">
+            <p class="kicker">Designs</p>
+            <h2>Mach sie zu deiner App.</h2>
+            <p>Fünf Farbwelten mit passendem App-Icon, hell oder dunkel, auf Wunsch mit reinem Schwarz für OLED-Displays.</p>
+            <ul class="swatches">
+              <li><i style="--a:#0f6652;--b:#5ff0c8"></i>Atleo</li>
+              <li><i style="--a:#164b8f;--b:#8fe3ff"></i>Ozean</li>
+              <li><i style="--a:#5e2478;--b:#ffb8e8"></i>Beere</li>
+              <li><i style="--a:#1c2125;--b:#9fb4c0"></i>Graphit</li>
+              <li><i style="--a:#7a4f1e;--b:#ffe7a8"></i>Sand</li>
+            </ul>
+          </div>
+          <div class="story-visual">
+            <figure class="phone"><img src="/img/screens/de/designs.jpg" alt="Die Auswahl der Designs im dunklen Modus" width="598" height="1300" loading="lazy"></figure>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker">Und noch mehr</p>
+          <h2>Durchdacht bis ins Detail.</h2>
+          <p>Gemacht für eine Hand, im Gym oder beim Essen.</p>
+        </div>
+        <ul class="features reveal">
+          <li class="feature">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="18" height="7.5" rx="2"/></svg></div>
+            <h3>Widgets</h3>
+            <p>Restliche Kalorien und Makros auf dem Home- und Sperrbildschirm, ohne die App zu öffnen.</p>
+          </li>
+          <li class="feature">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 6.6a5 5 0 0 0-8.8-2.9 5 5 0 0 0-8.8 2.9c0 5.4 8.8 11.4 8.8 11.4s8.8-6 8.8-11.4z"/><path d="M3.5 11h4l2-3 3 6 2-3h6"/></svg></div>
+            <h3>Apple Health</h3>
+            <p>Schritte, verbrannte Kalorien, Puls und Schlaf deiner Smartwatch auf einen Blick.</p>
+          </li>
+          <li class="feature">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 13.9L7 22l5-3 5 3-1.5-8.1"/></svg></div>
+            <h3>Abzeichen</h3>
+            <p>Serien, Rekorde und Meilensteine in Bronze, Silber, Gold und Platin.</p>
+          </li>
+          <li class="feature">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 2l20 20M8.5 16.5a5 5 0 0 1 7 0M5 13a10 10 0 0 1 5.2-2.8M19 13a10 10 0 0 0-2.3-1.6M2 8.8a15 15 0 0 1 4.2-2.7M22 8.8A15 15 0 0 0 10.7 5M12 20h.01"/></svg></div>
+            <h3>Funktioniert offline</h3>
+            <p>Alles wird zuerst auf deinem Gerät gespeichert und synchronisiert, sobald du wieder online bist.</p>
+          </li>
+          <li class="feature">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7M16 6l-4-4-4 4M12 2v13"/></svg></div>
+            <h3>Zum Teilen</h3>
+            <p>Dein Tag, deine Trainings und Abzeichen als Story-Card für Freunde.</p>
+          </li>
+          <li class="feature">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+            <h3>Deine Daten bleiben deine</h3>
+            <p>Keine Werbung, kein Verkauf deiner Daten. Auf Wunsch nutzt du Atleo als Gast, ganz ohne Kontaktdaten.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="plus" style="padding-top:0">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker">Kostenlos &amp; Plus</p>
+          <h2>Gratis gut. Mit Plus noch besser.</h2>
+          <p>Alles für den Alltag ist kostenlos und werbefrei. Atleo Plus ist für alle, die tiefer einsteigen wollen.</p>
+        </div>
+        <div class="plans reveal">
+          <div class="plan">
+            <h3>Kostenlos</h3>
+            <p>Für jeden Tag, ohne Werbung</p>
+            <ul class="checks">
+              <li>Ernährungstagebuch mit Barcode-Scanner und Suche</li>
+              <li>Kalorien und Makros mit persönlichem Tagesziel</li>
+              <li>Trainingstagebuch mit drei Vorlagen</li>
+              <li>Ziel-Coach mit 7-Tage-Check</li>
+              <li>3 KI-Scans zum Ausprobieren</li>
+              <li>Apple Health, Widget und Abzeichen</li>
+            </ul>
+          </div>
+          <div class="plan plus">
+            <h3>Atleo Plus</h3>
+            <p>Für mehr Durchblick und Fortschritt</p>
+            <ul class="checks">
+              <li>KI-Scan per Foto und Text, jeden Tag</li>
+              <li>Adaptives Kalorienziel aus deinem echten Verbrauch</li>
+              <li>Längere Verläufe mit Prognose und Erkenntnissen</li>
+              <li>„Fett oder Muskeln?“ und dein Kraftprofil</li>
+              <li>Trainingsfortschritt, Muskeln und Vorher/Nachher</li>
+              <li>Unbegrenzte Vorlagen und Mahlzeiten kopieren</li>
+              <li>Vier Designs mit App-Icons und das große Widget</li>
+            </ul>
+          </div>
+        </div>
+        <p class="plans-note">Atleo Plus schließt du in der App über den App Store ab.</p>
+      </div>
+    </section>
+
+    <section class="cta reveal">
+      <svg class="rings" aria-hidden="true"><use href="#rings"/></svg>
+      <img class="cta-icon" src="/favicon.svg" alt="" width="88" height="88">
+      <h2>Bereit für deinen Plan?</h2>
+      <p>Lade Atleo kostenlos und trag dein erstes Essen in Sekunden ein.</p>
+      <a class="store-badge" href="https://apps.apple.com/de/app/id6819698083"><img src="/img/app-store-de.svg" alt="Laden im App Store" width="160" height="53"></a>
+      <p class="store-note">Android bald bei Google Play</p>
+    </section>
+
+    <p class="note wrap">Atleo ersetzt keine ärztliche oder ernährungswissenschaftliche Beratung.</p>
   </main>
 
   <footer class="site-footer">
@@ -68,6 +288,8 @@
       <a href="/nutzungsbedingungen/">Nutzungsbedingungen</a>
       <a href="/impressum/">Impressum</a>
       <a href="/konto-loeschen/">Konto löschen</a>
+      <a href="mailto:contact@atleo.de">Kontakt</a>
+      <span class="copyright">© 2026 Atleo</span>
     </div>
   </footer>
 </body>
