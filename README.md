@@ -5,6 +5,8 @@ The website of the Atleo app, served by GitHub Pages at https://atleo.de.
 Plain HTML and CSS, no build step. German pages at the root, English pages under `/en/`.
 
 - `index.html`, `en/index.html`: the landing pages, edited here.
+- `kalorienbedarf-rechner/`, `en/calorie-calculator/`: the calorie calculator (`rechner.js`), it computes
+  the same as `lib/support/helper/calorie_caluclation.dart` in the app: change both together.
 - `konto-loeschen/`, `en/delete-account/`: how to delete the account, edited here. Google Play asks
   for this URL in the Data safety form.
 - `datenschutz/`, `nutzungsbedingungen/`, `impressum/` and `en/privacy/`, `en/terms/`, `en/imprint/`:

@@ -80,4 +80,20 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://atleo.de/en/delete-account/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://atleo.de/konto-loeschen/"/>
   </url>
+  <url>
+    <loc>https://atleo.de/kalorienbedarf-rechner/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://atleo.de/kalorienbedarf-rechner/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atleo.de/en/calorie-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://atleo.de/kalorienbedarf-rechner/"/>
+  </url>
+  <url>
+    <loc>https://atleo.de/en/calorie-calculator/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://atleo.de/kalorienbedarf-rechner/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://atleo.de/en/calorie-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://atleo.de/kalorienbedarf-rechner/"/>
+  </url>
 </urlset>

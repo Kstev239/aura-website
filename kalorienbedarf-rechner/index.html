@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kalorienbedarf berechnen: Rechner für Grundumsatz und Kaloriendefizit – Atleo</title>
+  <meta name="description" content="Kostenloser Kalorienrechner: Berechne Grundumsatz, Gesamtumsatz und dein Kalorienziel zum Abnehmen, Halten oder Zunehmen, mit Proteinempfehlung. Nach Mifflin-St Jeor, ohne Anmeldung.">
+  <meta name="apple-itunes-app" content="app-id=6819698083">
+  <meta name="theme-color" content="#f6f6f4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d0f12" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="Kalorienbedarf berechnen – Rechner für Grundumsatz und Kaloriendefizit">
+  <meta property="og:description" content="Grundumsatz, Gesamtumsatz und dein Kalorienziel in Sekunden. Kostenlos, ohne Anmeldung.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://atleo.de/img/og-de.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="Atleo">
+  <meta property="og:locale" content="de_DE">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:url" content="https://atleo.de/kalorienbedarf-rechner/">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/PlusJakartaSans-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="alternate" hreflang="de" href="https://atleo.de/kalorienbedarf-rechner/">
+  <link rel="alternate" hreflang="en" href="https://atleo.de/en/calorie-calculator/">
+  <link rel="alternate" hreflang="x-default" href="https://atleo.de/kalorienbedarf-rechner/">
+  <link rel="canonical" href="https://atleo.de/kalorienbedarf-rechner/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Wie berechne ich meinen Kalorienbedarf?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Zuerst wird der Grundumsatz mit der Mifflin-St-Jeor-Formel aus Gewicht, Größe, Alter und Geschlecht berechnet. Multipliziert mit deinem Aktivitätslevel (PAL-Wert, 1,2 bis 1,9) ergibt sich dein Gesamtumsatz, also was du an einem normalen Tag verbrauchst. Zum Abnehmen ziehst du davon ein Defizit ab, zum Zunehmen rechnest du einen Überschuss dazu."}
+      },
+      {
+        "@type": "Question",
+        "name": "Wie groß sollte mein Kaloriendefizit sein?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Ein Kilogramm Körperfett entspricht etwa 7.700 kcal. Für 0,5 kg pro Woche brauchst du also ein Defizit von rund 550 kcal am Tag. Ein guter Richtwert ist etwa 0,5 % deines Körpergewichts pro Woche. Frauen sollten ohne ärztliche Begleitung nicht unter 1.200 kcal, Männer nicht unter 1.500 kcal am Tag essen."}
+      },
+      {
+        "@type": "Question",
+        "name": "Wie viel Protein brauche ich beim Abnehmen?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Im Kaloriendefizit helfen etwa 1,6 g Protein pro Kilogramm Körpergewicht und Tag zusammen mit Krafttraining, die Muskulatur zu erhalten. Bei 80 kg sind das rund 130 g Protein am Tag."}
+      },
+      {
+        "@type": "Question",
+        "name": "Wie genau ist ein Kalorienrechner?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Jede Formel ist eine Schätzung, der echte Verbrauch kann um 10 % oder mehr abweichen. Ob dein Ziel passt, zeigt dein Gewichtsverlauf nach zwei bis drei Wochen. Die App Atleo vergleicht dafür dein Essen mit deinem Gewichtstrend und passt dein Ziel an deinen tatsächlichen Verbrauch an."}
+      }
+    ]
+  }
+  </script>
+  <script src="/site.js" defer></script>
+  <script src="/rechner.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/">Atleo</a>
+      <nav class="nav" aria-label="Seitenbereiche">
+        <a href="/#funktionen">Funktionen</a>
+        <a href="/kalorienbedarf-rechner/" aria-current="page">Kalorienrechner</a>
+        <a href="/#plus">Kostenlos &amp; Plus</a>
+      </nav>
+      <a class="lang" href="/en/calorie-calculator/" lang="en" hreflang="en">English</a>
+      <a class="header-cta" href="https://apps.apple.com/de/app/id6819698083">Laden</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="calc-hero">
+      <div class="wrap">
+        <h1>Kalorienbedarf berechnen</h1>
+        <p>Grundumsatz, Gesamtumsatz und dein Kalorienziel zum Abnehmen, Halten oder Zunehmen – in Sekunden, kostenlos und ohne Anmeldung.</p>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="calc">
+        <form class="calc-form" id="calc" novalidate>
+          <input type="hidden" name="units" value="metric">
+          <fieldset>
+            <legend>Geschlecht</legend>
+            <div class="segmented">
+              <label><input type="radio" name="sex" value="female"><span>Frau</span></label>
+              <label><input type="radio" name="sex" value="male"><span>Mann</span></label>
+              <label><input type="radio" name="sex" value="other"><span>Divers</span></label>
+            </div>
+          </fieldset>
+
+          <div class="fields">
+            <div class="field">
+              <label for="age">Alter</label>
+              <div class="input"><input id="age" name="age" type="number" inputmode="numeric" min="18" max="100" placeholder="30"><span class="unit">Jahre</span></div>
+            </div>
+            <div class="field" data-units="metric">
+              <label for="height">Größe</label>
+              <div class="input"><input id="height" name="height" type="number" inputmode="numeric" min="120" max="230" placeholder="175"><span class="unit">cm</span></div>
+            </div>
+            <div class="field">
+              <label for="weight">Gewicht</label>
+              <div class="input"><input id="weight" name="weight" type="text" inputmode="decimal" placeholder="75"><span class="unit">kg</span></div>
+            </div>
+          </div>
+
+          <fieldset>
+            <legend>Wie aktiv bist du?</legend>
+            <div class="choices">
+              <label><input type="radio" name="activity" value="1.2"><span><strong>Sitzend</strong><small>Sitzender Job und kaum Sport (bis 1 Stunde pro Woche)</small></span></label>
+              <label><input type="radio" name="activity" value="1.375"><span><strong>Leicht aktiv</strong><small>Sitzender Job und 1–3 Stunden Sport pro Woche, oder viel auf den Beinen (z. B. Verkauf)</small></span></label>
+              <label><input type="radio" name="activity" value="1.55"><span><strong>Mäßig aktiv</strong><small>3–5 Stunden Sport pro Woche, oder ein Job in Bewegung (z. B. Pflege, Gastro)</small></span></label>
+              <label><input type="radio" name="activity" value="1.725"><span><strong>Sehr aktiv</strong><small>6–7 Stunden Sport pro Woche, oder körperliche Arbeit (z. B. Handwerk, Lager)</small></span></label>
+              <label><input type="radio" name="activity" value="1.9"><span><strong>Extrem aktiv</strong><small>Körperliche Arbeit und viel Sport, oder täglich hartes Training</small></span></label>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Dein Ziel</legend>
+            <div class="segmented">
+              <label><input type="radio" name="goal" value="lose" checked><span>Abnehmen</span></label>
+              <label><input type="radio" name="goal" value="maintain"><span>Halten</span></label>
+              <label><input type="radio" name="goal" value="gain"><span>Zunehmen</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset id="rate-field" style="margin-bottom:0">
+            <legend>Tempo</legend>
+            <div class="segmented">
+              <label><input type="radio" name="rate" data-kg="0.25"><span>0,25 kg/Woche</span></label>
+              <label><input type="radio" name="rate" data-kg="0.5" checked><span>0,5 kg/Woche</span></label>
+              <label><input type="radio" name="rate" data-kg="0.75"><span>0,75 kg/Woche</span></label>
+            </div>
+          </fieldset>
+          <button class="button" type="submit">Berechnen</button>
+        </form>
+
+        <aside class="calc-result" aria-live="polite">
+          <div id="result-empty" class="result-empty">Gib Geschlecht, Alter, Größe, Gewicht und Aktivität ein, dann siehst du hier deinen Kalorienbedarf.</div>
+          <div id="result" hidden>
+            <p class="result-kicker">Dein Kalorienziel</p>
+            <p class="result-number"><span id="r-target"></span><small>kcal/Tag</small></p>
+            <p class="result-goal" id="r-goal"></p>
+            <dl class="breakdown">
+              <div><dt>Grundumsatz</dt><dd id="r-bmr"></dd></div>
+              <div><dt>Aktivität und Verdauung</dt><dd id="r-activity"></dd></div>
+              <div class="total"><dt>Gesamtumsatz</dt><dd id="r-tdee"></dd></div>
+              <div id="r-change-row"><dt id="r-change-label"></dt><dd id="r-change"></dd></div>
+              <div><dt>Protein (ab 1,6 g/kg)</dt><dd id="r-protein"></dd></div>
+            </dl>
+            <p class="warn" id="r-minimum" hidden></p>
+            <div class="result-cta">
+              <strong>Ein Rechner schätzt. Atleo lernt.</strong>
+              <p>Das adaptive Kalorienziel von Atleo Plus vergleicht dein Essen mit deinem Gewichtstrend und passt dein Ziel an deinen echten Verbrauch an. Kostenlos dabei: Barcode-Scanner, Trainingstagebuch und keine Werbung.</p>
+              <a class="store-badge" href="https://apps.apple.com/de/app/id6819698083"><img src="/img/app-store-de.svg" alt="Laden im App Store" width="140" height="47"></a>
+            </div>
+          </div>
+          <p class="privacy-hint">Deine Angaben bleiben in deinem Browser und werden nirgendwohin gesendet.</p>
+        </aside>
+      </div>
+
+      <article class="prose">
+        <h2>So berechnet der Rechner deinen Kalorienbedarf</h2>
+        <p>Dein Kalorienbedarf setzt sich aus drei Teilen zusammen: dem <strong>Grundumsatz</strong> (was dein Körper in Ruhe verbraucht), dem Verbrauch durch <strong>Bewegung und Verdauung</strong> und, wenn du ab- oder zunehmen willst, einem <strong>Defizit oder Überschuss</strong>.</p>
+
+        <h3>1. Grundumsatz nach Mifflin-St Jeor</h3>
+        <p>Die Mifflin-St-Jeor-Formel gilt als die genaueste der gängigen Formeln für Erwachsene:</p>
+        <div class="formula">Grundumsatz = 10 × Gewicht (kg) + 6,25 × Größe (cm) − 5 × Alter + s<br><small>s = +5 für Männer, −161 für Frauen (bei „Divers“ der Mittelwert −78)</small></div>
+
+        <h3>2. Gesamtumsatz mit dem PAL-Wert</h3>
+        <p>Der Grundumsatz mal deinem Aktivitätslevel (PAL-Wert) ergibt den Gesamtumsatz, auf Englisch TDEE. Das ist, was du an einem normalen Tag verbrauchst und essen kannst, ohne zu- oder abzunehmen.</p>
+        <table class="pal-table">
+          <thead><tr><th>Aktivität</th><th>Beschreibung</th><th>PAL</th></tr></thead>
+          <tbody>
+            <tr><th>Sitzend</th><td>Sitzender Job und kaum Sport</td><td>1,2</td></tr>
+            <tr><th>Leicht aktiv</th><td>1–3 Stunden Sport pro Woche oder viel auf den Beinen</td><td>1,375</td></tr>
+            <tr><th>Mäßig aktiv</th><td>3–5 Stunden Sport pro Woche oder ein Job in Bewegung</td><td>1,55</td></tr>
+            <tr><th>Sehr aktiv</th><td>6–7 Stunden Sport pro Woche oder körperliche Arbeit</td><td>1,725</td></tr>
+            <tr><th>Extrem aktiv</th><td>Körperliche Arbeit und viel Sport</td><td>1,9</td></tr>
+          </tbody>
+        </table>
+        <p>Im Zweifel nimm die niedrigere Stufe: Die meisten schätzen ihre Aktivität eher zu hoch ein.</p>
+
+        <h3>3. Kaloriendefizit oder -überschuss</h3>
+        <p>Ein Kilogramm Körperfett entspricht etwa <strong>7.700 kcal</strong>. Für 0,5 kg pro Woche brauchst du also ein Defizit von rund 550 kcal am Tag (0,5 × 7.700 ÷ 7). Der Rechner schlägt dir ein Tempo von etwa 0,5 % deines Körpergewichts pro Woche vor, das ist gut durchzuhalten und schont die Muskeln.</p>
+        <p>Damit es gesund bleibt, geht dein Ziel nie unter <strong>1.200 kcal</strong> (Frauen) bzw. <strong>1.500 kcal</strong> (Männer) am Tag. Liegt dein Tempo darunter, zeigt dir der Rechner die Grenze und wie schnell du damit wirklich abnimmst.</p>
+
+        <h2>Häufige Fragen</h2>
+        <div class="faq">
+          <details>
+            <summary>Was ist der Unterschied zwischen Grundumsatz und Gesamtumsatz?</summary>
+            <p>Der Grundumsatz ist die Energie, die dein Körper in völliger Ruhe für Atmung, Herzschlag und Organe braucht. Der Gesamtumsatz kommt dazu: Alltag, Sport und Verdauung. Essen solltest du dich am Gesamtumsatz orientieren, nicht am Grundumsatz.</p>
+          </details>
+          <details>
+            <summary>Wie viel Protein brauche ich beim Abnehmen?</summary>
+            <p>Im Kaloriendefizit helfen etwa 1,6 g Protein pro Kilogramm Körpergewicht und Tag zusammen mit Krafttraining, die Muskulatur zu erhalten. Bei 80 kg sind das rund 130 g am Tag.</p>
+          </details>
+          <details>
+            <summary>Wie genau ist ein Kalorienrechner?</summary>
+            <p>Jede Formel ist eine Schätzung, dein echter Verbrauch kann um 10 % oder mehr abweichen. Ob dein Ziel passt, zeigt dein Gewichtsverlauf nach zwei bis drei Wochen. Genau dafür gibt es in Atleo Plus das adaptive Kalorienziel: Es vergleicht, was du isst, mit deinem Gewichtstrend und rechnet aus, was du wirklich verbrauchst.</p>
+          </details>
+          <details>
+            <summary>Sollte ich Sport-Kalorien zusätzlich essen?</summary>
+            <p>Dein Aktivitätslevel enthält deinen Sport schon. Wer Kalorien von der Smartwatch zusätzlich isst, zählt sie oft doppelt. In Atleo kommt mit Apple Health nur die Bewegung zum Tagesbudget dazu, die über dein Aktivitätslevel hinausgeht.</p>
+          </details>
+          <details>
+            <summary>Warum nehme ich trotz Defizit nicht ab?</summary>
+            <p>Das Gewicht schwankt durch Wasser leicht um ein bis zwei Kilo von Tag zu Tag und überdeckt den Fettverlust oft für ein, zwei Wochen. Schau auf den Wochentrend statt auf einzelne Tage. Steht der Trend nach drei Wochen still, isst du wahrscheinlich mehr oder verbrauchst weniger als gedacht.</p>
+          </details>
+        </div>
+
+        <p class="note" style="text-align:left;max-width:none">Die Ergebnisse sind Schätzungen und ersetzen keine ärztliche oder ernährungsfachliche Beratung. Bei Vorerkrankungen, in der Schwangerschaft oder bei Essstörungen sprich bitte mit einer Fachperson.</p>
+      </article>
+    </div>
+
+    <section class="cta" style="margin-top:96px">
+      <svg class="rings" viewBox="0 0 1024 1024" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round"><circle cx="512" cy="512" r="480" stroke-opacity="0.35"/><path d="M512 112A400 400 0 1 1 131.6 388.4"/><path d="M512 192A320 320 0 1 1 263.2 713.2" stroke-opacity="0.75"/><path d="M512 272A240 240 0 0 1 542 750" stroke-opacity="0.55"/></g></svg>
+      <img class="cta-icon" src="/favicon.svg" alt="" width="88" height="88">
+      <h2>Dein Ziel, jeden Tag im Blick.</h2>
+      <p>Atleo rechnet dein Kalorienziel aus, zeigt dir, was heute noch übrig ist, und passt es mit der Zeit an deinen echten Verbrauch an.</p>
+      <a class="store-badge" href="https://apps.apple.com/de/app/id6819698083"><img src="/img/app-store-de.svg" alt="Laden im App Store" width="160" height="53"></a>
+      <p class="store-note">Kostenlos fürs iPhone · Android bald bei Google Play</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a href="/kalorienbedarf-rechner/">Kalorienrechner</a>
+      <a href="/datenschutz/">Datenschutzerklärung</a>
+      <a href="/nutzungsbedingungen/">Nutzungsbedingungen</a>
+      <a href="/impressum/">Impressum</a>
+      <a href="/konto-loeschen/">Konto löschen</a>
+      <a href="mailto:contact@atleo.de">Kontakt</a>
+      <span class="copyright">© 2026 Atleo</span>
+    </div>
+  </footer>
+</body>
+</html>
